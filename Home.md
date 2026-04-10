@@ -96,6 +96,7 @@ Features
   - 16 new Limestone blocks, 4 styles in 4 shades
   - Seaglass, Ethereal, and Prismatic blocks
   - Floral, Blooming, and Creeping Hedges 🌺
+  - And so many more!
 - Added the Thorny Hedge
   - Custom damage for dangerous plants: Flora 🌼
 - Added Four New Magic Lanterns:
@@ -108,7 +109,8 @@ Features
 - Added custom schematic dimensions!
   - flat
   - flat w/ water
-  - MCol schematic dimension by Thaylar & the LDT Team with fully pregenerated templates
+  - MCol schematic dimension by Thaylar & the LDT Team with fully pre-generated templates
+- Added native Connected Texture Models system!
 - Added native support for custom music 🎵
 - Added new MCol specific splash texts for the main menu
 - Added new skybox textures ☀️🌙
