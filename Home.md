@@ -82,6 +82,7 @@ Mods, Resourcepacks, and Datapacks You Will Not Need:
 - Tiny Skeletons, Baby Mobs
 - Torchmaster, Magnum Torch
 - Trash Slot, Trash Cans 🗑️
+- Uncrafting Table, Uncraft Everything ♻️
 - Universal Bone Meal
 - What The Bucket
 - Wither Skeleton Tweaks
