@@ -97,6 +97,7 @@ Features
   - Seaglass, Ethereal, and Prismatic blocks
   - Floral, Blooming, and Creeping Hedges 🌺
   - And so many more!
+  - ALL full blocks fully tagged for use with Domum Ornamentum
 - Added the Thorny Hedge
   - Custom damage for dangerous plants: Flora 🌼
 - Added Four New Magic Lanterns:
