@@ -51,6 +51,7 @@ Mods, Resourcepacks, and Datapacks You Will Not Need:
 - Block Runner
 - Clumps 💎
 - Colorful Hearts ❤️
+- Controlling
 - Death Finder
 - Easy Anvils, Repair Anvil, Anvil Repairing, Fixed Anvil Repair Cost, Unbreakable Anvil
 - Easy Homes, Simplest Homes, Home Wand, Set Home
