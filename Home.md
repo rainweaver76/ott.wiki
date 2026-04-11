@@ -28,10 +28,10 @@ Mods, Resourcepacks, and Datapacks You Will Not Need:
 - ANY World Generation Mods 🌎
   - This includes the Lithostitched suite (Tectonic, Underground Rivers, Improved Village Placement, etc)
 
-**Minecolonies:**
-- Copper Paths / Roads for Minecolonies
-- Minecolonies Oxidized Copper via Alchemist
-- Minecolonies Schematics World Template
+**MineColonies:**
+- Copper Paths / Roads for MineColonies
+- MineColonies Oxidized Copper via Alchemist
+- MineColonies Schematics World Template
 
 **Backports:**
 - Bundles of Bravery
@@ -52,6 +52,7 @@ Mods, Resourcepacks, and Datapacks You Will Not Need:
 - Clumps 💎
 - Colorful Hearts ❤️
 - Controlling
+- Crafting Tweaks
 - Death Finder
 - Easy Anvils, Repair Anvil, Anvil Repairing, Fixed Anvil Repair Cost, Unbreakable Anvil
 - Easy Homes, Simplest Homes, Home Wand, Set Home
@@ -66,6 +67,8 @@ Mods, Resourcepacks, and Datapacks You Will Not Need:
 - Low On Fire 🔥
 - Low Shield, Lower Shield, Small Shield & Totem, Smaller Shield & Totem
 - Mixed Litter, other randomization and variation mods/resourcepacks for mobs
+- Mouse Tweaks
+- Neat
 - No Farmland Trample, Trample No More
 - No Friendly Fire (includes pets, colonists, and visitors)
 - No Ruined Nether Portals
@@ -73,20 +76,26 @@ Mods, Resourcepacks, and Datapacks You Will Not Need:
 - OpenBlocks Elevators (vanilla and custom colors)
 - Overloaded Armor Bar
 - Permanent Sponges
+- Polymorph
 - Pretty Beaches 🏖️
 - Pretty Rain ⛅
+- Quick Paths
 - Safe Harvest
+- Searchables
 - Simple Grass Flowers, Better Grounds, Better Grass 🍀
 - Snow Under Trees, Simple Snowy Fix, Falling Snow ❄️
 - The Fence Unleashed 🐮
 - Tiny Coal, Tiny Charcoal
 - Tiny Skeletons, Baby Mobs
+- Toast Control
 - Torchmaster, Magnum Torch
 - Trash Slot, Trash Cans 🗑️
 - Uncrafting Table, Uncraft Everything ♻️
 - Universal Bone Meal
+- Unlocked Typing, Text Formatting
 - What The Bucket
 - Wither Skeleton Tweaks
+- WITS
 - Yeetus Experimentus
 - Yeetus Narratus 📢
 
