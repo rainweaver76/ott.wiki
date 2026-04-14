@@ -1,9 +1,9 @@
 But First... The Thank Yous!
 =======
+- THANK YOU to the LDT team for creating and maintaining the MineColonies mod!
 - THANK YOU to Imri, my 3D modeling soul sister and midwest clone!
 - THANK YOU to Thodor, who tolerated my 25-year lapse in Java to help me start on this project!
 - THANK YOU to Ayar for helping me test this insanity!
-- THANK YOU to the LDT team for creating and maintaining the MineColonies mod!
 
 FAQ:
 =======
@@ -39,7 +39,7 @@ Mods, Resourcepacks, and Datapacks You Will Not Need:
 - Spring to Life
 - Chase the Skies
 - Copper Age
-- Mounts of Mayhem (WIP)
+- Mounts of Mayhem
 
 **Mods, Resourcepacks, and Datapacks:**
 - Actually Harvest, Right Click Harvest, Simply Harvesting
