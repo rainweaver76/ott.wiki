@@ -49,6 +49,7 @@ Mods, Resourcepacks, and Datapacks You Will Not Need:
 - Better Days 🌛🌝🌜
 - Better Leaves, Bushy Leaves, JS Leaves+ 🍃
 - Block Runner
+- Clean View
 - Clumps 💎
 - Colorful Hearts ❤️
 - Controlling
