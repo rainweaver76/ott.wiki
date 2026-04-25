@@ -16,6 +16,7 @@ FAQ:
 Ongoing:
 ======= 
 - Updating all textures to 32x textures
+ - additional detailing where appropriate
 - Upgrading to 3D models for most blocks and items
 - Identifying and adding missing sound files
 - Identifying and adding missing recipes
@@ -49,6 +50,8 @@ Mods, Resourcepacks, and Datapacks You Will Not Need:
 - Better Days 🌛🌝🌜
 - Better Leaves, Bushy Leaves, JS Leaves+ 🍃
 - Block Runner
+- Chipped, Chiseled, Rechiseled, Chisel Chipped Integration
+- Clayworks, Stoneworks
 - Clean View
 - Clumps 💎
 - Colorful Hearts ❤️
