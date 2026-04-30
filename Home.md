@@ -61,6 +61,7 @@ Mods, Resourcepacks, and Datapacks You Will Not Need:
 - Easy Anvils, Repair Anvil, Anvil Repairing, Fixed Anvil Repair Cost, Unbreakable Anvil
 - Easy Homes, Simplest Homes, Home Wand, Set Home
 - Eating Animations
+  - native compatibility for: The Aether, Artifacts' Delight, [Let's Do] Beachparty, Born in Chaos, Bosses of Mass Destruction, Compat Delight, Enders Delight, Farmer's Delight, Loot & Explore, [Let's Do] Meadow, Jaden's Nether Expansion, My Nether's Delight, Oceans Delight, Quark, Rotten Creatures, Slimy Stuff, Supplementaries, Twilight Delight, Twilight Forest, Vanilla Cookbook, YUNG's Cave Biomes
 - Everything Copper, Better Copper, etc
 - Fortune Works On Ancient Debris
 - Healing Bed 🛏️
