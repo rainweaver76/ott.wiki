@@ -26,8 +26,6 @@ Mods, Resourcepacks, and Datapacks You Will Not Need:
 **Visuals:**
 - ANY 3D Model Mods or Resourcepacks
 - ANY 32x Texture Resourcepacks
-- ANY World Generation Mods 🌎
-  - This includes the Lithostitched suite (Tectonic, Underground Rivers, Improved Village Placement, etc)
 
 **MineColonies:**
 - Copper Paths / Roads for MineColonies
