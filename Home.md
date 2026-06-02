@@ -15,8 +15,6 @@ FAQ:
 
 Ongoing:
 ======= 
-- Updating all textures to 32x textures
- - additional detailing where appropriate
 - Upgrading to 3D models for most blocks and items
 - Identifying and adding missing sound files
 - Identifying and adding missing recipes
@@ -25,7 +23,6 @@ Mods, Resourcepacks, and Datapacks You Will Not Need:
 =======
 **Visuals:**
 - ANY 3D Model Mods or Resourcepacks
-- ANY 32x Texture Resourcepacks
 
 **MineColonies:**
 - Copper Paths / Roads for MineColonies
