@@ -45,7 +45,6 @@ Mods, Resourcepacks, and Datapacks You Will Not Need:
 - Better Days 🌛🌝🌜
 - Better Leaves, Bushy Leaves, JS Leaves+ 🍃
 - Block Runner
-- Chipped, Chiseled, Rechiseled, Chisel Chipped Integration
 - Clayworks, Stoneworks
 - Clean View
 - Clumps 💎
