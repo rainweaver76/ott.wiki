@@ -19,7 +19,7 @@ Ongoing:
 - Identifying and adding missing sound files
 - Identifying and adding missing recipes
 
-Mods, Resourcepacks, and Datapacks You Will Not Need:
+Highlights:
 =======
 **Visuals:**
 - ANY 3D Model Mods or Resourcepacks
@@ -101,6 +101,10 @@ Mods, Resourcepacks, and Datapacks You Will Not Need:
 
 Features
 =======
+- Native Support for Create
+  - native compatibility for Create ores, creation of the missing blocks for Chipped, Rechiseled, and Rechiseled: Create
+- Native Support for Chipped & Rechiseled
+  - creation of the missing blocks from existing sets, addition of Pale Oak Planks block sets, and blocks for custom wood and stone sets
 - New Blocks:
   - Gradient Concrete, Concrete Powder, Terracotta, Wool, and Stained Glass blocks
   - 16 new Limestone blocks, 4 styles in 4 shades
