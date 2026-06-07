@@ -1,10 +1,3 @@
-But First... The Thank Yous!
-=======
-- THANK YOU to the LDT team for creating and maintaining the MineColonies mod!
-- THANK YOU to Imri, my 3D modeling soul sister and midwest clone!
-- THANK YOU to Thodor, who tolerated my 25-year lapse in Java to help me start on this project!
-- THANK YOU to Ayar for helping me test this insanity!
-
 FAQ:
 =======
 1. Can you backport this to 1.yadda?
@@ -22,14 +15,14 @@ Ongoing:
 Highlights:
 =======
 **Visuals:**
-- ANY 3D Model Mods or Resourcepacks
+- Custom 3D Models and Features
 
-**MineColonies:**
-- Copper Paths / Roads for MineColonies
-- MineColonies Oxidized Copper via Alchemist
-- MineColonies Schematics World Template
+**MineColonies Additions:**
+- Copper Paths
+- Oxidized Copper via Alchemist
+- MineColonies Schematics World Template included as custom dimension
 
-**Backports:**
+**Full Backports:**
 - Bundles of Bravery
 - The Garden Awakens
 - Spring to Life
@@ -143,3 +136,10 @@ Features
   |:--|:-:|--:|
   |  |  |  |
   |  |  |  |
+
+The Thank Yous!
+=======
+- THANK YOU to the LDT team for creating and maintaining the MineColonies mod!
+- THANK YOU to Imri, my 3D modeling soul sister and midwest clone!
+- THANK YOU to Thodor, who tolerated my 25-year lapse in Java to help me start on this project!
+- THANK YOU to Ayar for helping me test this insanity!
